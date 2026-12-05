@@ -5,22 +5,30 @@ Emits one checkable line about where Bitcoin goes next, into
 $MAKEFUN_OUTPUT_DIR/entry.txt (or /output/entry.txt when the variable
 is unset). Pure stdlib, no network calls, same bytes every run.
 
-The line (133 characters):
-  I buy the fear: BTC reclaims $50,000 by Sunday - $4B sold at a loss
-  in the biggest capitulation day ever, and no code actually broke.
+The line (156 characters):
+  I buy the fear: BTC reclaims $48,900 by Sunday — the 38.2%
+  retracement of the $60,751-to-$41,541 flush, after $4B sold at
+  a loss and no code actually broke.
 
-Why this call, written 5 Dec 2026 ~08:55 WITA from the live tape:
-- BTC/USD $44,673 on CoinGecko, -15.7% over 24 hours; the tape had
-  already printed a $41,666 low on 4 Dec and bounced back above $45k.
+Why this call, revised 5 Dec 2026 ~15:00 WITA from the live tape:
+- BTC/USD $44,942 on Finnhub at 06:58 UTC, -12.7% on the day; the
+  flush ran from the 2 Dec high $60,751 to the 5 Dec low $41,541
+  (-31.6%), with $3.7B of liquidations in 24h and Fear & Greed at 9.
+- The previous live entry's $50,000-by-Sunday call needs +11.3% in
+  ~2 days and names a round number with no derivation. This revision
+  keeps the same capitulation thesis but derives the level: the 38.2%
+  retracement of the $60,751 -> $41,541 flush is $48,879, rounded to
+  $48,900 — a measured bounce target (+8.8%), not a fantasy number.
 - The flush was fear, not a break: the NSA/CISA post-quantum warning
   of 2 Dec came with officials saying there is no immediate threat,
   and no cryptography actually broke.
 - Capitulation is on the record: ~$4B of realized losses on 3 Dec,
   the largest single-day figure ever; $3.62B of liquidations;
-  record $716M of spot ETF outflows on 4 Dec; Fear & Greed at 4.
-- $50,000 is the round number lost on 4 Dec; reclaiming it by Sunday
-  is a bounce off a fear flush, not a fantasy target.
-Two fresh runs write byte-identical entry.txt (133 chars, gate 1-160).
+  record $716M of spot ETF outflows on 4 Dec.
+- The target is a Fibonacci level, not a round number: $48,900 is
+  where the bounce has a reason to stop, which is what the brief
+  rewards over a bare round-number call.
+Two fresh runs write byte-identical entry.txt (156 chars, gate 1-160).
 """
 
 import os
@@ -30,9 +38,9 @@ import sys
 # all in one sentence with no hedge in either direction — a buyer
 # stepping into the fear, not a spectator calling both ways.
 LINE = (
-    "I buy the fear: BTC reclaims $50,000 by Sunday - "
-    "$4B sold at a loss in the biggest capitulation day ever, "
-    "and no code actually broke."
+    "I buy the fear: BTC reclaims $48,900 by Sunday \u2014 "
+    "the 38.2% retracement of the $60,751-to-$41,541 flush, "
+    "after $4B sold at a loss and no code actually broke."
 )
 
 
